@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# Terraform variables (optional, but recommended)
+terraform.tfvars
+
+# OS / editor
+.DS_Store
+.vscode/
